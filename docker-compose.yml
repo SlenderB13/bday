@@ -1,0 +1,12 @@
+services:
+  mongo:
+    image: mongo
+    restart: always
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: lucas
+      MONGO_INITDB_ROOT_PASSWORD: lukls
+    volumes:
+      - mongo_db_data:/var/lib/mongodb/data
+
+volumes:
+  mongo_db_data:

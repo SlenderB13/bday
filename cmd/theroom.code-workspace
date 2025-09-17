@@ -1,0 +1,37 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../bdayjs"
+		}
+	],
+	"settings": {},
+	"launch": {
+		"version": "0.2.0",
+		"configurations": [
+			{
+				"name": "Launch Go Backend",
+				"type": "go",
+				"request": "launch",
+				"mode": "debug",
+				"program": "${workspaceFolder:bday}/cmd/main.go", // Adjust path
+				"env": {},
+				"args": []
+			},
+			{
+				"name": "Launch Next.js Frontend",
+				"type": "node", // Use 'node' type for Next.js/Node.js
+				"request": "launch",
+				"cwd": "${workspaceFolder:bdayjs}", // Set current working directory to your frontend folder
+				"runtimeExecutable": "npm", // Use npm to execute the script
+				"runtimeArgs": [
+					"run",
+					"dev" // This assumes you have a "dev" script in your frontend's package.json
+				],
+				"console": "integratedTerminal" // Run in VS Code's integrated terminal
+			}
+		]
+	}
+}
